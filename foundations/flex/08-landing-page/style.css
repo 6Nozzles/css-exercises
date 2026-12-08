@@ -1,0 +1,163 @@
+body {
+    display: flex;
+    flex-direction: column;
+    
+
+}
+header, footer, .main {
+    background-color: #1f2937
+    
+}
+footer {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    align-items: center;
+    color: white;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.links {
+    display: flex;
+    gap: 20px;
+
+    flex-direction: row;
+    width: auto;
+    
+    
+}
+a {
+color: lightgray;
+text-decoration: none;
+padding-right: 20px;
+}
+h3 {
+    padding-left: 20px;
+
+}
+.main {
+    padding-top: 50px;
+    color: white;
+display: flex;
+justify-content: center;
+align-items: center;
+    height: 300px;
+    width: 100%;
+}
+.main-text {
+    display: flex;
+    width: 400px;
+    height:300px;
+    flex-direction: column;
+
+}
+button {
+    padding: 5px;
+    background-color: blue;
+    font-size: 1rem;
+    color: white;
+    width: auto;
+    align-self: flex-start;
+}
+.main-image {
+    width: 350px;
+    background-color: darkgray;
+    height: 200px;
+
+}
+.container {
+    color: black;
+    background-color: white;
+    height: 300px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+
+
+}
+.images {
+    display: flex;
+    gap:40px;
+    justify-content: center;
+    align-items: center;
+
+}
+.one {
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+    
+    width: auto;
+    height: auto;
+}
+.one img {
+    height: 100px;
+    width: 100px;
+    border: 2px solid blue;
+    border-radius: 5px;
+    background-color: darkgray;
+}
+.info {
+    background-color: lightgray;
+    color: black;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+}
+.info p {
+    font-size: 2rem;
+    padding: 0 300px;
+    
+}
+.name {
+    font-weight: bold;
+    margin-top: 0;
+    margin-left: 500px;
+    
+}
+.sign-up {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    
+}
+.inner {
+    display: flex;
+    justify-content: center;
+    background-color: blue;
+    height: 100px;
+    width: 70%;
+    gap: 100px;
+    color: white;
+    align-items: center;
+    
+}
+h4 {
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+.inner-left p {
+    margin-top: 0px;
+}
+
+.inner button {
+    background-color: blue;
+    border: 2px solid white;
+    border-radius: 3px;
+    align-self: center;
+
+}
+
+
+
